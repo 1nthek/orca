@@ -26892,6 +26892,18 @@
       "dontAskAgain": "Nicht mehr fragen",
       "choiceFailed": "Deine Auswahl konnte nicht gespeichert werden. Versuch es erneut.",
       "choiceBusy": "Diese Auswahl konnte nicht gespeichert werden, solange {{distro}} beschäftigt ist. Versuch es gleich noch einmal."
+    },
+    "removalNotice": {
+      "label": "Von Windows aus geöffnete WSL-Projekte in {{distro}}",
+      "titleOne": "1 Projekt in {{distro}} wird von Windows aus geöffnet",
+      "titleMany": "{{n}} Projekte in {{distro}} werden von Windows aus geöffnet",
+      "why": "Ein zukünftiges Update öffnet WSL-Projekte nicht mehr von Windows aus. Deine Dateien bleiben, wo sie sind.",
+      "switchOff": "Aktiviere WSL-Distributionen als Hosts und verschiebe sie dann auf den Host {{distro}}.",
+      "declined": "Verschiebe sie auf den Host {{distro}}, um sie weiter in Orca zu nutzen.",
+      "copyCommand": "Befehl kopieren",
+      "copied": "Befehl kopiert",
+      "turnOn": "WSL-Hosts aktivieren",
+      "dismiss": "Ausblenden"
     }
   },
   "onboarding": {
@@ -27317,7 +27329,9 @@
       "gitMissing": "Git for Windows ist nicht installiert. Installiere es von git-scm.com und versuche es dann erneut.",
       "wslWorktrees": "WSL-Git hat diese Arbeitsbereiche erstellt, und Git for Windows kann sie nicht lesen: {{paths}}. Entferne sie oder belasse dieses Projekt bei WSL-Git.",
       "worktreeFolder": "Neue Arbeitsbereiche für dieses Projekt werden innerhalb von WSL angelegt. Wähle zuerst in den Einstellungen dieses Projekts einen Ordner auf einem Windows-Laufwerk."
-    }
+    },
+    "removalNotice": "Ein zukünftiges Update führt Git für Projekte auf einem Windows-Laufwerk nicht mehr in WSL aus. Verwende Git for Windows, damit dieses Projekt weiter wie gewohnt funktioniert.",
+    "removalNoticeDismiss": "Ausblenden"
   },
   "wslDriveUnc": {
     "label": "Speicherort",

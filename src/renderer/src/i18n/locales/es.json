@@ -27522,7 +27522,9 @@
       "gitMissing": "Git para Windows no está instalado. Instálalo desde git-scm.com y vuelve a intentarlo.",
       "wslWorktrees": "Git de WSL creó estos espacios de trabajo y Git para Windows no puede leerlos: {{paths}}. Quítalos o mantén este proyecto con Git de WSL.",
       "worktreeFolder": "Los espacios de trabajo nuevos de este proyecto están configurados para crearse dentro de WSL. Elige primero una carpeta en una unidad de Windows en los ajustes de este proyecto."
-    }
+    },
+    "removalNotice": "Una futura actualización dejará de ejecutar Git en WSL para proyectos en una unidad de Windows. Usa Git para Windows para que este proyecto siga funcionando igual.",
+    "removalNoticeDismiss": "Descartar"
   },
   "wslDriveUnc": {
     "label": "Ubicación",
@@ -28053,6 +28055,18 @@
       "dontAskAgain": "No volver a preguntar",
       "choiceFailed": "No se pudo guardar tu elección. Inténtalo de nuevo.",
       "choiceBusy": "No se pudo guardar esa elección mientras {{distro}} está ocupado. Inténtalo de nuevo en un momento."
+    },
+    "removalNotice": {
+      "label": "Proyectos de WSL abiertos desde Windows en {{distro}}",
+      "titleOne": "1 proyecto de {{distro}} se abre desde Windows",
+      "titleMany": "{{n}} proyectos de {{distro}} se abren desde Windows",
+      "why": "Una futura actualización dejará de abrir proyectos de WSL desde Windows. Tus archivos se quedan donde están.",
+      "switchOff": "Activa las distribuciones de WSL como hosts y luego muévelos al host {{distro}}.",
+      "declined": "Muévelos al host {{distro}} para seguir usándolos en Orca.",
+      "copyCommand": "Copiar comando",
+      "copied": "Comando copiado",
+      "turnOn": "Activar hosts de WSL",
+      "dismiss": "Descartar"
     }
   },
   "automations": {

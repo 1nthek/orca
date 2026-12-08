@@ -34,6 +34,7 @@ import { LocalGitToolchainScanBanner } from '../repo/toolchain/LocalGitToolchain
 import { SeveredTerminalDaemonBanner } from '../maintenance/terminal-daemon/SeveredTerminalDaemonBanner'
 import { StalledTerminalDaemonBanner } from '../maintenance/terminal-daemon/StalledTerminalDaemonBanner'
 import { WslBridgeMovePromptSlot } from '../wsl-move/WslBridgeMovePromptSlot'
+import { WslBridgeRemovalNoticeSlot } from '../wsl-move/WslBridgeRemovalNoticeSlot'
 import { SidebarBotsSplit, SidebarProjectsListSlot } from './SidebarBotsSplit'
 import { SidebarContentViewport } from './SidebarContentViewport'
 import { SidebarSectionDragOverlay } from './SidebarSectionDragOverlay'
@@ -276,6 +277,7 @@ function Sidebar({
             <>
               <LocalGitToolchainScanBanner />
               <WslBridgeMovePromptSlot />
+              <WslBridgeRemovalNoticeSlot />
               <StartupWorktreeRefreshStatus />
               <WorktreeCardsIntroNotice />
             </>

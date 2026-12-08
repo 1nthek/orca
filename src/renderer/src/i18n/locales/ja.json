@@ -26691,7 +26691,9 @@
       "gitMissing": "Git for Windows がインストールされていません。git-scm.com からインストールしてから、もう一度お試しください。",
       "wslWorktrees": "これらのワークスペースは WSL の Git で作成されたため、Git for Windows では読み取れません: {{paths}}。これらを削除するか、このプロジェクトで WSL の Git を使い続けてください。",
       "worktreeFolder": "このプロジェクトの新しいワークスペースは WSL 内に作成するよう設定されています。先にこのプロジェクトの設定で、Windows ドライブ上のフォルダーを選択してください。"
-    }
+    },
+    "removalNotice": "今後のアップデートで、Windows ドライブ上のプロジェクトの Git を WSL で実行しなくなります。このプロジェクトを同じように使い続けるには Git for Windows を使ってください。",
+    "removalNoticeDismiss": "閉じる"
   },
   "wslDriveUnc": {
     "label": "場所",
@@ -27211,6 +27213,18 @@
       "dontAskAgain": "今後表示しない",
       "choiceFailed": "選択を保存できませんでした。もう一度お試しください。",
       "choiceBusy": "{{distro}} が処理中のため、この選択を保存できませんでした。しばらくしてからもう一度お試しください。"
+    },
+    "removalNotice": {
+      "label": "{{distro}} で Windows から開いている WSL プロジェクト",
+      "titleOne": "{{distro}} の 1 件のプロジェクトを Windows から開いています",
+      "titleMany": "{{distro}} の {{n}} 件のプロジェクトを Windows から開いています",
+      "why": "今後のアップデートで、WSL プロジェクトを Windows から開く方法は使えなくなります。ファイルはそのまま残ります。",
+      "switchOff": "WSL ディストリビューションをホストとして使う設定をオンにしてから、{{distro}} ホストに移動してください。",
+      "declined": "Orca で引き続き使うには、{{distro}} ホストに移動してください。",
+      "copyCommand": "コマンドをコピー",
+      "copied": "コマンドをコピーしました",
+      "turnOn": "WSL ホストをオンにする",
+      "dismiss": "閉じる"
     }
   },
   "automations": {

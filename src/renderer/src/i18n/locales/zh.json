@@ -27255,6 +27255,18 @@
       "dontAskAgain": "不再询问",
       "choiceFailed": "无法保存你的选择。请重试。",
       "choiceBusy": "{{distro}} 正忙，无法保存这个选择。请稍后再试。"
+    },
+    "removalNotice": {
+      "label": "{{distro}} 中从 Windows 打开的 WSL 项目",
+      "titleOne": "{{distro}} 中有 1 个项目是从 Windows 打开的",
+      "titleMany": "{{distro}} 中有 {{n}} 个项目是从 Windows 打开的",
+      "why": "未来的更新将不再支持从 Windows 打开 WSL 项目。你的文件会保留在原处。",
+      "switchOff": "请开启将 WSL 发行版用作主机，然后把它们移到 {{distro}} 主机。",
+      "declined": "将它们移到 {{distro}} 主机，即可继续在 Orca 中使用。",
+      "copyCommand": "复制命令",
+      "copied": "已复制命令",
+      "turnOn": "开启 WSL 主机",
+      "dismiss": "关闭"
     }
   },
   "automations": {
@@ -31204,7 +31216,9 @@
       "gitMissing": "未安装 Git for Windows，请从 git-scm.com 安装，然后重试",
       "wslWorktrees": "这些工作区由 WSL Git 创建，Git for Windows 无法读取它们：{{paths}}。请移除它们，或让此项目继续使用 WSL Git",
       "worktreeFolder": "此项目的新工作区被设置为创建在 WSL 内，请先在此项目的设置中选择一个位于 Windows 驱动器上的文件夹"
-    }
+    },
+    "removalNotice": "未来的更新将不再在 WSL 中为 Windows 驱动器上的项目运行 Git。请使用 Git for Windows，让此项目照常工作。",
+    "removalNoticeDismiss": "关闭"
   },
   "wslDriveUnc": {
     "label": "位置",

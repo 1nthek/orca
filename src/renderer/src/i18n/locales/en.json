@@ -28086,6 +28086,18 @@
       "dontAskAgain": "Don't ask again",
       "choiceFailed": "Couldn't save your choice. Try again.",
       "choiceBusy": "Couldn't save that choice while {{distro}} is busy. Try again in a moment."
+    },
+    "removalNotice": {
+      "label": "WSL projects opened from Windows in {{distro}}",
+      "titleOne": "1 project in {{distro}} is opened from Windows",
+      "titleMany": "{{n}} projects in {{distro}} are opened from Windows",
+      "why": "A future update stops opening WSL projects from Windows. Your files stay where they are.",
+      "switchOff": "Turn on WSL distros as hosts, then move them to the {{distro}} host.",
+      "declined": "Move them to the {{distro}} host to keep using them in Orca.",
+      "copyCommand": "Copy command",
+      "copied": "Command copied",
+      "turnOn": "Turn on WSL hosts",
+      "dismiss": "Dismiss"
     }
   },
   "onboarding": {
@@ -28560,7 +28572,9 @@
       "gitMissing": "Git for Windows is not installed. Install it from git-scm.com, then try again.",
       "wslWorktrees": "WSL Git created these workspaces, and Git for Windows cannot read them: {{paths}}. Remove them, or keep this project on WSL Git.",
       "worktreeFolder": "New workspaces for this project are set to go inside WSL. Choose a folder on a Windows drive in this project’s settings first."
-    }
+    },
+    "removalNotice": "A future update stops running Git in WSL for projects on a Windows drive. Use Git for Windows to keep this project working the same way.",
+    "removalNoticeDismiss": "Dismiss"
   },
   "wslDriveUnc": {
     "label": "Location",
