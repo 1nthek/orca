@@ -66,10 +66,11 @@ export function applyWslMoveUserAction(
   if (action === 'decline') {
     return applyWslMoveReleasedByUser(record, now, 'not-asked')
   }
+  // Only Retry asks for a move; after a Restore, the next move is the orchestrator's own.
   return withWslMoveOrchestratorState(record, { kind: 'pending' }, now, {
     attempts: 0,
     appVersion,
-    userAsked: true
+    ...(action === 'retry' ? { userAsked: true as const } : {})
   })
 }
 
